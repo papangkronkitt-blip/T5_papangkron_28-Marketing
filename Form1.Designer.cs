@@ -30,6 +30,20 @@
         {
             label1 = new Label();
             groupBox1 = new GroupBox();
+            button9 = new Button();
+            button8 = new Button();
+            button7 = new Button();
+            button6 = new Button();
+            label10 = new Label();
+            label9 = new Label();
+            label8 = new Label();
+            label7 = new Label();
+            button5 = new Button();
+            button4 = new Button();
+            button3 = new Button();
+            textBox1 = new TextBox();
+            label6 = new Label();
+            Category1 = new ComboBox();
             Price1 = new TextBox();
             Key_product1 = new TextBox();
             nameproduct1 = new TextBox();
@@ -40,20 +54,6 @@
             label3 = new Label();
             label2 = new Label();
             dataGridView1 = new DataGridView();
-            Category1 = new ComboBox();
-            label6 = new Label();
-            textBox1 = new TextBox();
-            button3 = new Button();
-            button4 = new Button();
-            button5 = new Button();
-            label7 = new Label();
-            label8 = new Label();
-            label9 = new Label();
-            label10 = new Label();
-            button6 = new Button();
-            button7 = new Button();
-            button8 = new Button();
-            button9 = new Button();
             groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             SuspendLayout();
@@ -99,6 +99,129 @@
             groupBox1.TabIndex = 1;
             groupBox1.TabStop = false;
             groupBox1.Text = "ข้อมูลสินค้า";
+            // 
+            // button9
+            // 
+            button9.Location = new Point(156, 415);
+            button9.Name = "button9";
+            button9.Size = new Size(118, 23);
+            button9.TabIndex = 22;
+            button9.Text = "แสดงทั้งหมด";
+            button9.UseVisualStyleBackColor = true;
+            // 
+            // button8
+            // 
+            button8.Location = new Point(32, 415);
+            button8.Name = "button8";
+            button8.Size = new Size(118, 23);
+            button8.TabIndex = 21;
+            button8.Text = "ค้นหา";
+            button8.UseVisualStyleBackColor = true;
+            // 
+            // button7
+            // 
+            button7.Location = new Point(166, 362);
+            button7.Name = "button7";
+            button7.Size = new Size(75, 23);
+            button7.TabIndex = 20;
+            button7.Text = "ล้าง";
+            button7.UseVisualStyleBackColor = true;
+            // 
+            // button6
+            // 
+            button6.Location = new Point(15, 362);
+            button6.Name = "button6";
+            button6.Size = new Size(75, 23);
+            button6.TabIndex = 19;
+            button6.Text = "ลบสินค้า";
+            button6.UseVisualStyleBackColor = true;
+            // 
+            // label10
+            // 
+            label10.AutoSize = true;
+            label10.Location = new Point(96, 337);
+            label10.Name = "label10";
+            label10.Size = new Size(37, 15);
+            label10.TabIndex = 18;
+            label10.Text = "จำนวน";
+            // 
+            // label9
+            // 
+            label9.AutoSize = true;
+            label9.Location = new Point(96, 279);
+            label9.Name = "label9";
+            label9.Size = new Size(37, 15);
+            label9.TabIndex = 17;
+            label9.Text = "จำนวน";
+            // 
+            // label8
+            // 
+            label8.AutoSize = true;
+            label8.Location = new Point(96, 308);
+            label8.Name = "label8";
+            label8.Size = new Size(37, 15);
+            label8.TabIndex = 16;
+            label8.Text = "จำนวน";
+            // 
+            // label7
+            // 
+            label7.AutoSize = true;
+            label7.Location = new Point(96, 250);
+            label7.Name = "label7";
+            label7.Size = new Size(37, 15);
+            label7.TabIndex = 15;
+            label7.Text = "จำนวน";
+            // 
+            // button5
+            // 
+            button5.Location = new Point(15, 246);
+            button5.Name = "button5";
+            button5.Size = new Size(75, 23);
+            button5.TabIndex = 14;
+            button5.Text = "ขาย";
+            button5.UseVisualStyleBackColor = true;
+            // 
+            // button4
+            // 
+            button4.Location = new Point(15, 246);
+            button4.Name = "button4";
+            button4.Size = new Size(75, 23);
+            button4.TabIndex = 13;
+            button4.Text = "นำเข้า4";
+            button4.UseVisualStyleBackColor = true;
+            // 
+            // button3
+            // 
+            button3.Location = new Point(15, 275);
+            button3.Name = "button3";
+            button3.Size = new Size(75, 23);
+            button3.TabIndex = 12;
+            button3.Text = "ส่งออก";
+            button3.UseVisualStyleBackColor = true;
+            // 
+            // textBox1
+            // 
+            textBox1.Location = new Point(91, 189);
+            textBox1.Name = "textBox1";
+            textBox1.Size = new Size(138, 23);
+            textBox1.TabIndex = 11;
+            // 
+            // label6
+            // 
+            label6.AutoSize = true;
+            label6.Location = new Point(6, 197);
+            label6.Name = "label6";
+            label6.Size = new Size(62, 15);
+            label6.TabIndex = 10;
+            label6.Text = "จำนวนสินค้า";
+            // 
+            // Category1
+            // 
+            Category1.FormattingEnabled = true;
+            Category1.Location = new Point(91, 151);
+            Category1.Name = "Category1";
+            Category1.Size = new Size(138, 23);
+            Category1.TabIndex = 9;
             // 
             // Price1
             // 
@@ -178,133 +301,10 @@
             // dataGridView1
             // 
             dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView1.Location = new Point(585, 73);
+            dataGridView1.Location = new Point(653, 82);
             dataGridView1.Name = "dataGridView1";
             dataGridView1.Size = new Size(669, 488);
             dataGridView1.TabIndex = 2;
-            // 
-            // Category1
-            // 
-            Category1.FormattingEnabled = true;
-            Category1.Location = new Point(91, 151);
-            Category1.Name = "Category1";
-            Category1.Size = new Size(138, 23);
-            Category1.TabIndex = 9;
-            // 
-            // label6
-            // 
-            label6.AutoSize = true;
-            label6.Location = new Point(6, 197);
-            label6.Name = "label6";
-            label6.Size = new Size(62, 15);
-            label6.TabIndex = 10;
-            label6.Text = "จำนวนสินค้า";
-            // 
-            // textBox1
-            // 
-            textBox1.Location = new Point(91, 189);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(138, 23);
-            textBox1.TabIndex = 11;
-            // 
-            // button3
-            // 
-            button3.Location = new Point(15, 275);
-            button3.Name = "button3";
-            button3.Size = new Size(75, 23);
-            button3.TabIndex = 12;
-            button3.Text = "ส่งออก";
-            button3.UseVisualStyleBackColor = true;
-            // 
-            // button4
-            // 
-            button4.Location = new Point(15, 246);
-            button4.Name = "button4";
-            button4.Size = new Size(75, 23);
-            button4.TabIndex = 13;
-            button4.Text = "นำเข้า4";
-            button4.UseVisualStyleBackColor = true;
-            // 
-            // button5
-            // 
-            button5.Location = new Point(15, 246);
-            button5.Name = "button5";
-            button5.Size = new Size(75, 23);
-            button5.TabIndex = 14;
-            button5.Text = "ขาย";
-            button5.UseVisualStyleBackColor = true;
-            // 
-            // label7
-            // 
-            label7.AutoSize = true;
-            label7.Location = new Point(96, 250);
-            label7.Name = "label7";
-            label7.Size = new Size(37, 15);
-            label7.TabIndex = 15;
-            label7.Text = "จำนวน";
-            // 
-            // label8
-            // 
-            label8.AutoSize = true;
-            label8.Location = new Point(96, 308);
-            label8.Name = "label8";
-            label8.Size = new Size(37, 15);
-            label8.TabIndex = 16;
-            label8.Text = "จำนวน";
-            // 
-            // label9
-            // 
-            label9.AutoSize = true;
-            label9.Location = new Point(96, 279);
-            label9.Name = "label9";
-            label9.Size = new Size(37, 15);
-            label9.TabIndex = 17;
-            label9.Text = "จำนวน";
-            // 
-            // label10
-            // 
-            label10.AutoSize = true;
-            label10.Location = new Point(96, 337);
-            label10.Name = "label10";
-            label10.Size = new Size(37, 15);
-            label10.TabIndex = 18;
-            label10.Text = "จำนวน";
-            // 
-            // button6
-            // 
-            button6.Location = new Point(15, 362);
-            button6.Name = "button6";
-            button6.Size = new Size(75, 23);
-            button6.TabIndex = 19;
-            button6.Text = "ลบสินค้า";
-            button6.UseVisualStyleBackColor = true;
-            // 
-            // button7
-            // 
-            button7.Location = new Point(166, 362);
-            button7.Name = "button7";
-            button7.Size = new Size(75, 23);
-            button7.TabIndex = 20;
-            button7.Text = "ล้าง";
-            button7.UseVisualStyleBackColor = true;
-            // 
-            // button8
-            // 
-            button8.Location = new Point(32, 415);
-            button8.Name = "button8";
-            button8.Size = new Size(118, 23);
-            button8.TabIndex = 21;
-            button8.Text = "ค้นหา";
-            button8.UseVisualStyleBackColor = true;
-            // 
-            // button9
-            // 
-            button9.Location = new Point(156, 415);
-            button9.Name = "button9";
-            button9.Size = new Size(118, 23);
-            button9.TabIndex = 22;
-            button9.Text = "แสดงทั้งหมด";
-            button9.UseVisualStyleBackColor = true;
             // 
             // Form1
             // 
@@ -316,6 +316,7 @@
             Controls.Add(label1);
             Name = "Form1";
             Text = "Form1";
+            Load += Form1_Load;
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
